@@ -100,3 +100,30 @@ All edits below were made in the Shorthand editor and republished on 2 December 
 5. Background rhythm. Photographs now appear only at the hero, at chapter transitions and at the conclusion; body sections sit on the cream ground. Dark grounds are reserved for the title band and the closing prompt.
 
 Note: the interactive caries and infection charts remain embedded in the story and live on GitHub Pages. `interactive/timeline.html` is still published on Pages but is no longer embedded anywhere in the story.
+
+## Revision log: ground colour system and section motifs (second pass)
+
+Republished 2 December 2026 (18:41). Same desktop-first review at roughly 1800 x 950.
+
+The problem this pass fixed was colour logic. Before the change the published story used four unrelated systems: eight sections on navy `#0A2459`, two on `#010817`, three on `#222222`, one on pure white and one on pale blue `#EAEFF9`. That is why the scroll felt arbitrary — a blue section, a differently coloured one, then blue again, with no relationship between the colour and what the section was saying.
+
+What the research said. Shorthand's section options only offer Light, Dark or a custom colour per section, and the story-level CSS editor is the documented way to target one section by ID; the help pages also restate the WCAG AA floor (4.5:1 for body text, 3:1 for large text). Advice written specifically about scroll-driven colour (Animation Handbook, "Scroll-Driven Background Color") and about narrative palettes (Colorik's core / support / accent / neutral framework) converges on three rules: give each section a ground of its own instead of alternating at random, let the ground itself register progress through the story, and keep the palette restricted so the same colour always means the same thing.
+
+1. **Grounds: one ground per chapter, deepening as the story goes down.** The metaphor is soil stratigraphy — the reader digs through the deposit as the argument builds, so the background carries the progress information the way a core sample does.
+
+| Section | Was | Now |
+| --- | --- | --- |
+| The Settlement Rises | `#222222` | `#F7F1E5` topsoil |
+| Counting the Gains | `#010817` | `#F2E8D6` |
+| Smaller Bodies / The Height Evidence | navy | `#EDDDC5` |
+| Crowded Lives / The Marks of Crowding / Bodies Under Load | navy, white | `#E5D2B5` |
+| Written on the Teeth / The Combined Burden | `#222222`, navy | `#DDC6A6` |
+| What Should We Count? / Three Questions to Carry | navy, near black | `#D6BA94` deepest light layer |
+| Before You Leave | `#222222` | `#F7F1E5` back at the surface |
+| The Metric Map | pale blue `#EAEFF9` | `#F7F1E5` |
+
+2. **Ink inverted on the light grounds.** Because every body section had been light text on dark, none of them could simply be re-grounded. All twelve light sections now carry `#2B2622` body text, `#74341A` headings and `#8A4B22` links, set section by section so the dark sections keep their original treatment.
+3. **Dark grounds now mean something.** Only the cover, the title band, the closing photo and the sources stay dark; they frame the story and are no longer used for body text.
+4. **Agricultural motifs, deliberately quiet.** Four line drawings sit at 13% opacity in the corner of a section container, cropped slightly off the edge: wheat behind "The Settlement Rises", a sheep behind "Smaller Bodies", a long bone behind "Crowded Lives", a molar behind "Written on the Teeth". They put the domestication and skeletal material into the frame without competing with the charts, which stay the brightest thing on the page. The PNGs live in `icons/` and are served from GitHub Pages.
+5. **The closing photograph was recoloured.** The conclusion photo had been a cobalt duotone, the one saturated blue left in a warm story. A CSS filter converts it to a warm sepia and darkens it so the cream headline still clears contrast; the photograph now reads as an archival print rather than a different design.
+
