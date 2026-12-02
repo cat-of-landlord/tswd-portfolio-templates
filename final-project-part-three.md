@@ -87,4 +87,16 @@ An AI assistant helped regenerate the chart set in a unified palette, assemble t
 
 # Final thoughts
 
-The biggest change from Part II is structural: the story now follows one continuous argument instead of presenting sections in isolation, which was the central reviewer concern. Remaining work before submission is to publish the Shorthand story, complete the contrast and gloss cleanup, paste the story text into a Word document for TurnItIn, and add the published link to the final presentation spreadsheet.
+The biggest change from Part II is structural: the story now follows one continuous argument instead of presenting sections in isolation, which was the central reviewer concern. The story is now published at https://carnegiemellon.shorthandstories.com/what-did-agriculture-cost/index.html and that link is in the final presentation spreadsheet. Remaining before submission: move `interactive/timeline.html` into the chapter where a reader would actually use it (or retire it), and paste the story text into a Word document for TurnItIn.
+
+## Revision log: Shorthand edits after the peer review
+
+All edits below were made in the Shorthand editor and republished on 2 December 2026 (16:27). Review was desktop-first at roughly 1800 x 950.
+
+1. Title page. Removed the second full-bleed photograph (the bucrania wall) that produced a hard horizontal seam directly under the hero. The section is now text-only, 50% height, dark ground, and carries the course line plus the byline.
+2. "The Settlement Rises". The embedded interactive timeline was replaced with the static population chart (sketch1_population.png). The iframe duplicated the two-panel chart used later and spoiled the stature finding in the opening chapter.
+3. "The Metric Map". The old two-column table (Measure / What it shows) was replaced by a three-column table: What we count / What it answers / What it leaves out, preceded by "Two ledgers, one history", which states the argument the table is supposed to carry. The replacement is a custom HTML block styled in the story palette; the legacy table is hidden with section-scoped CSS.
+4. "Before You Leave". Converted from a full-bleed photo section to a text-only dark band at 50% height, so the closing prompt reads as a deliberate pause rather than a thin strip over a background image.
+5. Background rhythm. Photographs now appear only at the hero, at chapter transitions and at the conclusion; body sections sit on the cream ground. Dark grounds are reserved for the title band and the closing prompt.
+
+Note: the interactive caries and infection charts remain embedded in the story and live on GitHub Pages. `interactive/timeline.html` is still published on Pages but is no longer embedded anywhere in the story.
