@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caries stayed elevated across 1,150 years</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+  html, body { margin:0; padding:0; background:#F7F1E6; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 14px 16px 8px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; color:#2E2823; font-size: 19px; margin: 4px 0 6px; }
+  p  { font-family: Georgia, "Times New Roman", serif; color:#2E2823; font-size: 12.5px; line-height: 1.45; margin: 0 0 8px; }
+  .src { font-size: 11px; color:#6f655b; font-style: italic; }
+  #chart { width: 100%; height: 480px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Caries stayed elevated across 1,150 years</h1>
+  <p>Hover the bars to compare female and male prevalence in each period. Tooth decay never falls back to the low forager baseline even in the final, more dispersed phase.</p>
+  <div id="chart"></div>
+  <p class="src">Source: Larsen et al. (2019), PNAS, caries prevalence by sex and period, Catalhoyuk skeletal series.</p>
+</div>
+<script>
+const data = [{"x": ["Early 7100-6700 BCE", "Middle 6700-6500 BCE", "Late 6500-5950 BCE"], "y": [10.5, 12.9, 10.4], "type": "bar", "name": "Adult females", "marker": {"color": "#B5563C"}, "hovertemplate": "%{y}% carious"}, {"x": ["Early 7100-6700 BCE", "Middle 6700-6500 BCE", "Late 6500-5950 BCE"], "y": [9.7, 10.0, 11.0], "type": "bar", "name": "Adult males", "marker": {"color": "#7C8452"}, "hovertemplate": "%{y}% carious"}];
+const layout = {"paper_bgcolor": "#F7F1E6", "plot_bgcolor": "#F7F1E6", "font": {"family": "Georgia, \"Times New Roman\", serif", "color": "#2E2823", "size": 12}, "margin": {"l": 64, "r": 24, "t": 36, "b": 52}, "hovermode": "x unified", "barmode": "group", "xaxis": {"gridcolor": "#D8CDBC"}, "yaxis": {"title": {"text": "Carious lesion prevalence (%)"}, "range": [0, 16], "gridcolor": "#D8CDBC"}, "legend": {"orientation": "h", "y": -0.18}};
+const config = { responsive: true, displaylogo: false,
+  modeBarButtonsToRemove: ["lasso2d","select2d","autoScale2d"] };
+Plotly.newPlot("chart", data, layout, config);
+</script>
+</body>
+</html>

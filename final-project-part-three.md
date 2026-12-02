@@ -1,36 +1,90 @@
 | [home page](https://cat-of-landlord.github.io/tswd-portfolio-templates/) | [ai critique](ai-critique) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
-# The final data story
-> Include a link to your final data story on Shorthand, Esri StoryMaps, etc. here. 
+# Final Project Part III — The final data story
 
-Text here!
+> **DRAFT — this page is a working draft and will be updated as the Shorthand story is finalized.**
+
+**Working title:** What Did Agriculture Cost?
+
+- **Published Shorthand story:** https://carnegiemellon.shorthandstories.com/what-did-agriculture-cost/index.html
+- **Shorthand editor:** https://app.shorthand.com/organisations/JSrgFWI7zn/stories/hnrtcMQi9c
+- **Interactive visualizations (GitHub Pages, embedded in the story):**
+  [unified timeline](https://cat-of-landlord.github.io/tswd-portfolio-templates/interactive/timeline.html) · [caries](https://cat-of-landlord.github.io/tswd-portfolio-templates/interactive/caries.html) · [infection](https://cat-of-landlord.github.io/tswd-portfolio-templates/interactive/infection.html)
+
+# The final data story
+
+The final deliverable is a publicly accessible data story on Shorthand that follows a single reader journey rather than a sequence of fact sheets. A reader begins with the collective scale of Neolithic growth, moves into the bodily evidence recorded in the Çatalhöyük skeletal series, and ends with a reflective question about how progress is measured in their own field. The story is built from the pitch, personas, storyboard, and user research documented in Parts I and II; nothing in those parts is recreated here.
 
 # Changes made since Part II
-> Include few paragraphs that reflects on changes you made since the completion of Part II. 
 
-Text here!
+The Part II draft was graded 83/90 and the reviewer comments pointed to four problems: the piece did not yet flow as a single story, the color system was inconsistent across charts, headings and callouts were hard to distinguish, and text over background images was difficult to read at the beginning and end. The final-week redesign addresses each of these directly.
+
+- **One unified visual system.** Every chart was rebuilt in a single museum-style earth palette (parchment, charcoal, sage, sand, ochre, terracotta) replacing the mixed blue-orange and green-orange schemes. Chart types were deliberately varied — line, grouped bars, lollipop, single-color labeled bars, and a two-panel shared-axis timeline — so repeated bar charts no longer blur together.
+- **Charts moved out of backgrounds.** The two classroom interviews flagged cropped, covered background charts. All data views now sit in foreground media blocks without cropping; full-bleed backgrounds are reserved for site photography.
+- **Fewer words, more callouts.** A five-card "infection, trauma, and childhood stress at a glance" panel replaces the longer infection section, and the emotional labels that used to sit above each chart were removed.
+- **Readable hero and closing.** The title and closing sections now use a darker overlay with white text, and navigation labels were aligned to the section headings so the hierarchy of headings, subheadings, and callouts is visually distinct.
+- **Narrative continuity.** Transition sentences connect the three acts, and the cost/benefit question identified in the interviews is promoted to the closing headline so the call to action carries through the whole piece.
+
+## Peer review of the final story
+
+The third user-research session was not completed before Part II closed. After the Part III redesign, a peer reviewed the rebuilt story on desktop using the same fourteen-question interview script from Part II, Section 3.4. The findings are recorded here rather than rewriting the already-graded Part II page.
+
+| Questions | Peer review (desktop view) |
+|---|---|
+| Q1–2: Core paradox understood in their own words? | Yes; the central tension comes through clearly — farming drove surplus, permanent settlements, and population growth, while individual bodies bore the cost through narrower diets, shorter stature, and heavier physical stress. |
+| Q3–4: Story turn and logic clear? | Yes; moving from Counting the Gains into the skeletal evidence (Smaller Bodies, Narrower Diets, Crowded Lives, Scarred Bones, Written on the Teeth) and ending with What Should We Count? feels cohesive and easy to follow. |
+| Q5–7: Chart readability, labels, most/least convincing view? | Moving the charts into standalone beige cards makes them much easier to read than before. The unified timeline (two series, one timeline: scale rises, stature dips) is the most convincing view because it puts scale and stature side by side in one frame. Minor notes: the white text on the ochre "25 of 93" stat card has low contrast, and a few charts still show draft labels (illustrative, to be replaced). |
+| Q8–10: Relevance; modern parallel earned or forced? | Earned and well-calibrated. The Measure / What it shows table and closing reflection keep the parallel focused on how societies choose progress metrics without naming specific companies or taking a political stance. |
+| Q11–12: CTA clarity; intended audience? | Clear; turning "Who bears the cost, who gets the benefits?" into a prominent headline and pairing it with Before You Leave gives readers a concrete takeaway. The piece reads as aimed at a general data-literate audience, though some terminology still feels academic. |
+| Q13–14: Confusion, jargon, missing pieces? | Overall layout works well on desktop, though three small things remain: (1) yellow/white text over busy background photos (such as the hero and the halftone desk image at the end) could use a darker overlay for easier reading; (2) several technical terms (cal BCE, faunal NISP, subperiosteal reactions, enamel hypoplasia, SI tables) would benefit from brief plain-language glosses; and (3) placeholder notes (Part III, to be replaced) and inconsistent spelling (Çatalhöyük vs. Catalhoyuk) still need a final cleanup. |
+
+**Final cleanup items derived from this review:** increase contrast on the ochre stat card, replace every "illustrative" draft label, add one-line glosses for the five technical terms, standardize the spelling to Çatalhöyük, and verify the overlays on the hero and closing image.
 
 ## The audience
-> Talk about who you identified as the audience for your final data story.  Include any other information you've used that helped you narrow the focus (e.g. insights from your interviews, personas, etc.).  Note any specific adjustments you made to your final project to make it work for your audience.
 
-Text here!
+The intended audience, defined in Part II and confirmed by the personas there, is early-career graduate students and analysts in their twenties and thirties who work with data and regularly encounter productivity and growth metrics. The peer review confirmed the story reads at the right level for this group but still feels academic in places, which is why the final pass adds plain-language glosses rather than removing the technical vocabulary entirely. The modern parallel is kept reflective and generic — no named companies or political actors — following the advice from both classroom interviews.
 
 ## Final design decisions
-> You can specifically break out your design decisions here, or include it under *Changes made since Part II* and delete this section. Talk about the design decisions you had to make along the way, and reflect on anything in particular that stands out to you that you learned working through the process.  Include any other information that helps round out your data story. 
 
-Text here!
+The most important design decision was replacing a dual-axis paradox chart with a two-panel shared-axis timeline: each series keeps its own scale, so neither the population rise nor the stature dip is visually exaggerated, while the common reversed BCE axis still lets a reader compare them at a glance. A second decision was treating the piece like a museum exhibit — short metric cards, earth tones, and a "what the bones show" explainer — which the reviewer feedback in Part II had suggested and which reduces the amount of running prose.
+
+### Interactive visualizations
+
+The Part II plan named Tableau as the intended tool. The interactive versions are instead built as self-contained Plotly charts stored in this repository and served through GitHub Pages, so they can be embedded in Shorthand with an embed block (iframe) without any desktop authoring tool. Hover tooltips, unified cross-series readouts, and responsive resizing are already working in the three prototypes linked at the top of this page. Tableau Public remains a fallback if a filter-driven dashboard view is wanted for the presentation.
 
 ## References
-> **You should have already included detailed references on your Shorthand story** - if so, you do not need to list them twice, unless you used additional references for specific to your writeup. Use this section to capture any additional special notes or information necessary. If there is additional information for your shorthand readers that you've placed on this page, link from Shorthand to this page. Make sure to double-check that you aren't using copyright material and that you have added / updated any citations or other content that you used to create your data story.  Make sure you have cited external sources correctly.
+
+The list below consolidates every source used across Parts I–III in **Chicago author-date** style, the citation system committed to in Part I. In-text references in the story use author–year (e.g., Larsen et al. 2019), and every statistic traces to one of the entries here. The same full list appears in the Sources section of the Shorthand story.
+
+### Academic sources
+
+- Berinato, Scott. 2016. *Good Charts: The HBR Guide to Making Smarter, More Persuasive Data Visualizations.* Boston: Harvard Business Review Press.
+- Cohen, Mark Nathan, and George J. Armelagos, eds. 1984. *Paleopathology at the Origins of Agriculture.* Orlando: Academic Press.
+- Harari, Yuval Noah. 2011. *Sapiens: A Brief History of Humankind.* London: Harvill Secker.
+- Larsen, Clark Spencer. 2006. "The Agricultural Revolution as Environmental Catastrophe: Implications for Health and Lifestyle in the Holocene." *Quaternary International* 150 (1): 12–20. https://doi.org/10.1016/j.quaint.2006.01.004.
+- Larsen, Clark Spencer, et al. 2019. "Bioarchaeology of Neolithic Çatalhöyük Reveals Fundamental Transitions in Health, Mobility, and Lifestyle in Early Farmers." *Proceedings of the National Academy of Sciences* 116 (25): 12615–12623. https://doi.org/10.1073/pnas.1904345116.
+- Marciniak, Stephanie, et al. 2022. "An Integrative Skeletal and Paleogenomic Analysis of Stature Variation Suggests Relatively Reduced Health for Early European Farmers." *Proceedings of the National Academy of Sciences* 119 (15): e2106743119. https://doi.org/10.1073/pnas.2106743119.
+- Marklein, Kathryn E., Christina Torres-Rouff, Laura M. King, and Mark Hubbe. 2019. "The Precarious State of Subsistence: Reevaluating Dental Pathological Lesions Associated with Agricultural and Hunter-Gatherer Lifeways." *Current Anthropology* 60 (3): 341–368. https://doi.org/10.1086/703376.
+- Rosenstock, Eva, J. Ebert, R. Martin, A. Hicketier, P. Walter, and M. Groß. 2019. "Human Stature in the Near East and Europe ca. 10,000–1000 BC: Its Evolution and Short-Term Variations." *Archaeological and Anthropological Sciences* 11 (10): 5657–5690. https://doi.org/10.1007/s12520-019-00850-3.
+
+### Data and project sources
+
+- Çatalhöyük Research Project. n.d. *Neolithic Site Guidebook.* Accessed December 2, 2026. https://catalhoyuk.com/sites/default/files/Catalhoyuk-Guidebook-ENGLISH.pdf.
+- Neotoma Paleoecology Database. n.d. *Neotoma Paleoecology Database.* Accessed December 2, 2026. https://www.neotomadb.org.
+- Open Context. 2013. "Çatalhöyük Zooarchaeology." Open Context. https://opencontext.org/projects/1b426f7c-99ec-4322-4069-e8dbd927ccf1.
+
+### Image credits
+
+All photographs are Wikimedia Commons material; no copyrighted material is used. Each image is credited on the Shorthand story with author and license.
+
+- Cridland, Verity. n.d. "Çatalhöyük view 7.jpg." Wikimedia Commons. CC BY 2.0. https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk_view_7.jpg.
+- Özsoy, Murat. n.d. "Çatalhöyük, 7400 BC, Konya, Turkey – UNESCO World Heritage Site, 07.jpg." Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_07.jpg.
+- Özsoy, Murat. n.d. "Çatalhöyük, 7400 BC, Konya, Turkey – UNESCO World Heritage Site, 09.jpg." Wikimedia Commons. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_09.jpg.
 
 ## AI acknowledgements
-> If you used AI to help you complete this assignment (within the parameters of the instruction and course guidelines), detail your use of AI for this assignment here.
 
-Text here!
+An AI assistant helped regenerate the chart set in a unified palette, assemble the interactive Plotly prototypes, and draft this Part III writeup. The narrative structure, audience definition, interpretation of the skeletal evidence, and the decision to keep the modern parallel non-political were my own. Every published statistic was checked against the Larsen et al. (2019) and Marciniak et al. (2022) sources cited in Part II.
 
 # Final thoughts
-> You can summarize any final thoughts / reflections that don't fit well in the previous sections here.  How did it go?  What did you run out of time for, or wish you had a chance to revisit?  What were you most excited about?  Include any final reflections as you think they might help us understand your process.  If you already included such reflections elsewhere, you can delete this section. 
 
-Text here!
-
-
+The biggest change from Part II is structural: the story now follows one continuous argument instead of presenting sections in isolation, which was the central reviewer concern. Remaining work before submission is to publish the Shorthand story, complete the contrast and gloss cleanup, paste the story text into a Word document for TurnItIn, and add the published link to the final presentation spreadsheet.

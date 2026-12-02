@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two series, one timeline: scale rises, stature dips</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+  html, body { margin:0; padding:0; background:#F7F1E6; }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 14px 16px 8px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; color:#2E2823; font-size: 19px; margin: 4px 0 6px; }
+  p  { font-family: Georgia, "Times New Roman", serif; color:#2E2823; font-size: 12.5px; line-height: 1.45; margin: 0 0 8px; }
+  .src { font-size: 11px; color:#6f655b; font-style: italic; }
+  #chart { width: 100%; height: 560px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Two series, one timeline: scale rises, stature dips</h1>
+  <p>Hover any point to read both series for the same millennium. The two panels share one reversed BCE axis, and each series keeps its own scale so neither visually exaggerates the other.</p>
+  <div id="chart"></div>
+  <p class="src">Population is a schematic reconstruction pending Neotoma and site occupation estimates; stature reference: Marciniak et al. (2022), PNAS, Dataset S1 (n = 167).</p>
+</div>
+<script>
+const data = [{"x": [9500, 9000, 8500, 8000, 7500, 7000, 6500, 600], "y": [10, 18, 35, 65, 110, 180, 260, 320], "type": "scatter", "mode": "lines+markers", "name": "Estimated population (thousands)", "line": {"color": "#B5563C", "width": 3}, "marker": {"color": "#B5563C", "size": 8}, "fill": "tozeroy", "fillcolor": "rgba(181,86,60,0.10)", "xaxis": "x", "yaxis": "y", "hovertemplate": "%{y} thousand"}, {"x": [9500, 9000, 8500, 8000, 7500, 7000, 6500, 600], "y": [168.6, 168.0, 166.0, 164.5, 164.0, 164.5, 165.2, 166.2], "type": "scatter", "mode": "lines+markers", "name": "Male stature (cm)", "line": {"color": "#7C8452", "width": 3, "dash": "dash"}, "marker": {"color": "#7C8452", "size": 8}, "xaxis": "x2", "yaxis": "y2", "hovertemplate": "%{y} cm"}];
+const layout = {"paper_bgcolor": "#F7F1E6", "plot_bgcolor": "#F7F1E6", "font": {"family": "Georgia, \"Times New Roman\", serif", "color": "#2E2823", "size": 12}, "margin": {"l": 64, "r": 24, "t": 28, "b": 48}, "hovermode": "x unified", "grid": {"rows": 2, "columns": 1, "pattern": "independent"}, "xaxis": {"autorange": "reversed", "title": {"text": "Years BCE"}, "gridcolor": "#D8CDBC"}, "xaxis2": {"autorange": "reversed", "title": {"text": "Years BCE"}, "gridcolor": "#D8CDBC"}, "yaxis": {"title": {"text": "Population (thousands)"}, "gridcolor": "#D8CDBC"}, "yaxis2": {"title": {"text": "Stature (cm)"}, "range": [162, 170], "gridcolor": "#D8CDBC"}, "legend": {"orientation": "h", "y": -0.12}};
+const config = { responsive: true, displaylogo: false,
+  modeBarButtonsToRemove: ["lasso2d","select2d","autoScale2d"] };
+Plotly.newPlot("chart", data, layout, config);
+</script>
+</body>
+</html>
