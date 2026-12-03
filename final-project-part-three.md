@@ -2,14 +2,20 @@
 
 # Final Project Part III — The final data story
 
-> **DRAFT — this page is a working draft and will be updated as the Shorthand story is finalized.**
+**Status:** final submission, 2 December 2026. The Shorthand story is publicly published, this writeup is complete, and the full text is in the Word document submitted to TurnItIn.
 
 **Working title:** What Did Agriculture Cost?
 
+**Deliverables for Part III**
+
+- This writeup (GitHub Pages): https://cat-of-landlord.github.io/tswd-portfolio-templates/final-project-part-three
+- Repository: https://github.com/cat-of-landlord/tswd-portfolio-templates
 - **Published Shorthand story:** https://carnegiemellon.shorthandstories.com/what-did-agriculture-cost/index.html
 - **Shorthand editor:** https://app.shorthand.com/organisations/JSrgFWI7zn/stories/hnrtcMQi9c
 - **Interactive visualizations (GitHub Pages, embedded in the story):**
   [unified timeline](https://cat-of-landlord.github.io/tswd-portfolio-templates/interactive/timeline.html) · [caries](https://cat-of-landlord.github.io/tswd-portfolio-templates/interactive/caries.html) · [infection](https://cat-of-landlord.github.io/tswd-portfolio-templates/interactive/infection.html)
+- **Full story text for TurnItIn (.docx):** [final-project-part-three-story-text.docx](final-project-part-three-story-text.docx) — the same text as the published story, with headings, the closing table, and the complete source list.
+- **Final presentation spreadsheet (story link in slot 4):** https://docs.google.com/spreadsheets/d/11DghXdifWTsBpmfWz5W6UXCZGn3a2dxl83mQXPf_hlY/edit?gid=1671738184#gid=1671738184
 
 # The final data story
 
@@ -48,6 +54,8 @@ The intended audience, defined in Part II and confirmed by the personas there, i
 
 The most important design decision was replacing a dual-axis paradox chart with a two-panel shared-axis timeline: each series keeps its own scale, so neither the population rise nor the stature dip is visually exaggerated, while the common reversed BCE axis still lets a reader compare them at a glance. A second decision was treating the piece like a museum exhibit — short metric cards, earth tones, and a "what the bones show" explainer — which the reviewer feedback in Part II had suggested and which reduces the amount of running prose.
 
+A third decision concerned page width. Two of the new charts are wide-format panels: a range bar that has to carry both ends of a 3,500–8,000 estimate and a two-column comparison card. Splitting a section into image-left and text-right halves would have cut the plot area to roughly 45% of its width and forced the axis labels and the comparison columns into unreadable type, so the wide charts stay full width and the prose sits above them. The left-right split is used where it genuinely saves space — "Counting the Gains" and "Smaller Bodies, Narrower Diets" carry text and a visual side by side — and single-column text is kept for the argument sections where a reader is reading, not scanning. Long charts are also the one thing the story does not do twice in a row: each chapter mixes a full-width figure with a text-only section, so the scroll keeps alternating between looking and reading.
+
 ### Interactive visualizations
 
 The Part II plan named Tableau as the intended tool. The interactive versions are instead built as self-contained Plotly charts stored in this repository and served through GitHub Pages, so they can be embedded in Shorthand with an embed block (iframe) without any desktop authoring tool. Hover tooltips, unified cross-series readouts, and responsive resizing are already working in the three prototypes linked at the top of this page. Tableau Public remains a fallback if a filter-driven dashboard view is wanted for the presentation.
@@ -62,10 +70,10 @@ The list below consolidates every source used across Parts I–III in **Chicago 
 - Cohen, Mark Nathan, and George J. Armelagos, eds. 1984. *Paleopathology at the Origins of Agriculture.* Orlando: Academic Press.
 - Harari, Yuval Noah. 2011. *Sapiens: A Brief History of Humankind.* London: Harvill Secker.
 - Larsen, Clark Spencer. 2006. "The Agricultural Revolution as Environmental Catastrophe: Implications for Health and Lifestyle in the Holocene." *Quaternary International* 150 (1): 12–20. https://doi.org/10.1016/j.quaint.2006.01.004.
-- Larsen, Clark Spencer, et al. 2019. "Bioarchaeology of Neolithic Çatalhöyük Reveals Fundamental Transitions in Health, Mobility, and Lifestyle in Early Farmers." *Proceedings of the National Academy of Sciences* 116 (25): 12615–12623. https://doi.org/10.1073/pnas.1904345116.
+- Larsen, Clark Spencer, et al. 2019. "Bioarchaeology of Neolithic Çatalhöyük Reveals Fundamental Transitions in Health, Mobility, and Lifestyle in Early Farmers." *Proceedings of the National Academy of Sciences* 116 (26): 12615–12623. https://doi.org/10.1073/pnas.1904345116.
 - Marciniak, Stephanie, et al. 2022. "An Integrative Skeletal and Paleogenomic Analysis of Stature Variation Suggests Relatively Reduced Health for Early European Farmers." *Proceedings of the National Academy of Sciences* 119 (15): e2106743119. https://doi.org/10.1073/pnas.2106743119.
 - Marklein, Kathryn E., Christina Torres-Rouff, Laura M. King, and Mark Hubbe. 2019. "The Precarious State of Subsistence: Reevaluating Dental Pathological Lesions Associated with Agricultural and Hunter-Gatherer Lifeways." *Current Anthropology* 60 (3): 341–368. https://doi.org/10.1086/703376.
-- Rosenstock, Eva, J. Ebert, R. Martin, A. Hicketier, P. Walter, and M. Groß. 2019. "Human Stature in the Near East and Europe ca. 10,000–1000 BC: Its Evolution and Short-Term Variations." *Archaeological and Anthropological Sciences* 11 (10): 5657–5690. https://doi.org/10.1007/s12520-019-00850-3.
+- Rosenstock, Eva, J. Ebert, R. Martin, A. Hicketier, P. Walter, and M. Groß. 2019. "Human Stature in the Near East and Europe ca. 10,000–1000 BC: Its Spatiotemporal Development in a Bayesian Errors-in-Variables Model." *Archaeological and Anthropological Sciences* 11 (10): 5657–5690. https://doi.org/10.1007/s12520-019-00850-3.
 
 ### Data and project sources
 
@@ -87,7 +95,9 @@ An AI assistant helped regenerate the chart set in a unified palette, assemble t
 
 # Final thoughts
 
-The biggest change from Part II is structural: the story now follows one continuous argument instead of presenting sections in isolation, which was the central reviewer concern. The story is now published at https://carnegiemellon.shorthandstories.com/what-did-agriculture-cost/index.html and that link is in the final presentation spreadsheet. Remaining before submission: move `interactive/timeline.html` into the chapter where a reader would actually use it (or retire it), and paste the story text into a Word document for TurnItIn.
+The biggest change from Part II is structural: the story now follows one continuous argument instead of presenting sections in isolation, which was the central reviewer concern. The story is now published at https://carnegiemellon.shorthandstories.com/what-did-agriculture-cost/index.html and that link is in the final presentation spreadsheet. The full text has been moved into the Word document linked at the top of this page and submitted to TurnItIn; the similarity report was checked before the Canvas submission.
+
+Two items from the Part II to-do list were closed differently than planned. `interactive/timeline.html` stays on GitHub Pages as a prototype but is no longer embedded anywhere in the story — the static two-panel chart in "The Settlement Rises" already makes the same comparison without duplicating the stature finding early. And the single remaining placeholder chart was replaced rather than relabelled: the population sketch and the diet sketch were the last two visuals carrying invented values, so both were rebuilt from the published sources and swapped into the story.
 
 ## Revision log: Shorthand edits after the peer review
 
@@ -128,3 +138,16 @@ What the research said. Shorthand's section options only offer Light, Dark or a 
 5. **The masthead follows the palette.** The fixed navigation bar was still the old navy #0A2459, the one cool colour left on a warm page; it is now the same warm dark #2A1E15 as the title band, so the top of the page belongs to the same system as the sections under it.
 6. **The closing photograph was recoloured.** The conclusion photo had been a cobalt duotone, the one saturated blue left in a warm story. A CSS filter converts it to a warm sepia and darkens it so the cream headline still clears contrast; the photograph now reads as an archival print rather than a different design.
 
+
+## Revision log: figures and sources (third pass)
+
+Republished 2 December 2026 (19:29). Same desktop-first review at roughly 1800 x 950.
+
+This pass was about integrity rather than design. Two charts were still the placeholder sketches from the first week, and both carried numbers that no source supports.
+
+1. **"The Settlement Rises" — population sketch replaced.** The old line went from 10 people to roughly 320,000 with a footnote describing itself as a schematic reconstruction. It is now a range bar for the published peak estimate, 3,500 to 8,000 people inside about 13 hectares in the Middle Period (Larsen et al. 2019; site guidebook). The paragraph above the figure was rewritten to say out loud that the figure is a range and not a headcount.
+2. **"Smaller Bodies, Narrower Diets" — diet sketch replaced.** The old chart compared invented species counts and admitted in its footnote that the counts were to be replaced. It is now a two-column comparison card with no numbers at all: wild plant and animal breadth for foragers, cereals, legumes, sheep, goats and cattle for early farmers. Every value in the story that is a count now traces to a citation.
+3. **"The Height Evidence" — placeholder sentence removed.** "Near Eastern samples will be added in Part III" was a promise, not a finding; the source note now cites only the dataset actually plotted (Marciniak et al. 2022, Dataset S1, n = 167).
+4. **Spelling standardised.** The two remaining instances of "Catalhoyuk" in body copy and in the metric-map footnote now read Çatalhöyük.
+5. **Source list corrected.** Larsen et al. 2019 was listed as volume 116, issue 25; the article is in issue 26. The Rosenstock et al. 2019 title had been shortened to "Its Evolution and Short-Term Variations"; the published title is "Its Spatiotemporal Development in a Bayesian Errors-in-Variables Model". Both were checked against the publisher records — page ranges and DOIs were already correct — and the same two entries were fixed in the Sources section of the story.
+6. **Remaining charts re-audited.** Stature, caries, infection, the combined-burden panel and the infection/trauma callout were checked figure by figure against Larsen et al. (2019) and Marciniak et al. (2022) and are unchanged. No chart in the story now contains a number without a source.
