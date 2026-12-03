@@ -141,7 +141,7 @@ What the research said. Shorthand's section options only offer Light, Dark or a 
 
 ## Revision log: figures and sources (third pass)
 
-Republished 2 December 2026 (19:29). Same desktop-first review at roughly 1800 x 950.
+Republished 2 December 2026 (19:29 and 19:45). Same desktop-first review at roughly 1800 x 950.
 
 This pass was about integrity rather than design. Two charts were still the placeholder sketches from the first week, and both carried numbers that no source supports.
 
@@ -151,3 +151,4 @@ This pass was about integrity rather than design. Two charts were still the plac
 4. **Spelling standardised.** The two remaining instances of "Catalhoyuk" in body copy and in the metric-map footnote now read Çatalhöyük.
 5. **Source list corrected.** Larsen et al. 2019 was listed as volume 116, issue 25; the article is in issue 26. The Rosenstock et al. 2019 title had been shortened to "Its Evolution and Short-Term Variations"; the published title is "Its Spatiotemporal Development in a Bayesian Errors-in-Variables Model". Both were checked against the publisher records — page ranges and DOIs were already correct — and the same two entries were fixed in the Sources section of the story.
 6. **Remaining charts re-audited.** Stature, caries, infection, the combined-burden panel and the infection/trauma callout were checked figure by figure against Larsen et al. (2019) and Marciniak et al. (2022) and are unchanged. No chart in the story now contains a number without a source.
+7. **Stature chart and its description cleaned.** The caption baked into `sketch2_stature.png` still ended with "Near East samples to be added", a note about future data rather than about the figure; the chart was re-exported with the citation only, re-uploaded, and its alt text now states the actual values for each period instead of a data note. In the same pass, the sentence above the population figure was corrected to point to the figure above it rather than below.
