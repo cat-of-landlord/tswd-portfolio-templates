@@ -1,4 +1,8 @@
+| [home page](https://cat-of-landlord.github.io/tswd-portfolio-templates/) | [ai critique](ai-critique) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
+
 # AI Chat Transcript — Google Gemini
+
+*Supporting evidence for [Critique by design](critique-by-design): the prompts used are listed in [genai prompts](genai_prompts).*
 
 **Tool:** Google Gemini (CMU-approved; provided free through CMU with usage limits)
 **Input file:** `Life Expectancy at Birth.xlsx` (uploaded)

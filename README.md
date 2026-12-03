@@ -35,7 +35,7 @@ After graduating, I'm aiming for roles at the intersection of data, product and 
 
 # Portfolio
 
-This section pre-populates the pages I'll fill in throughout the course. The page stubs are already scaffolded from the course template.
+Everything I made for this course, collected in one place. The three critique assignments each have their own page; the final project runs across three linked pages and one published story.
 
 ## Assignments
 
@@ -48,13 +48,20 @@ This section pre-populates the pages I'll fill in throughout the course. The pag
 The final project will be documented across three parts:
 
 - [Final Project Part I](final-project-part-one)
-- [Final Project Part II](final-project-part-two) — [published Shorthand story](https://carnegiemellon.shorthandstories.com/what-did-agriculture-cost/index.html)
+- [Final Project Part II](final-project-part-two)
 - [Final Project Part III](final-project-part-three)
+
+The finished story is published on Shorthand: **[What Did Agriculture Cost?](https://carnegiemellon.shorthandstories.com/what-did-agriculture-cost/index.html)**
 
 ---
 
 ## References
-_List any references used for this page here._
+
+_Images and data used across these pages are cited on the page where they appear. This page itself uses no data._
+
+- Course portfolio template, Carnegie Mellon University 95-703 *Telling Stories with Data*, Fall 2026.
+- Portrait photo: my own.
+- Site built with GitHub Pages; charts drawn with Python/matplotlib and Plotly.
 
 ## AI acknowledgements
 I used an AI coding assistant to set up this portfolio — forking the course template, enabling GitHub Pages, and drafting the About me / What I hope to learn sections based on my own resume, within the course's permitted AI-use guidelines. All facts on this page reflect my own background and plans.
